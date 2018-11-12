@@ -17,10 +17,13 @@ As it stands, the player relies on two dependencies:
 Our custom fork of the reference implementation of the ***dynamic adaptive streaming over http*** protocol. Used for MSE (Media Source Extension) capable devices. This is required in specifically by `bigscreen-player`, when the mse-strategy is used.
 
 #### [TAL Playback Modifiers](http://bbc.github.io/tal/overview/device-configuration.html)
-TV application layer modifiers. Handles lower level interaction with specific devices. The TAL device object needs to be dynamically injected into `bigscreen-player` upon construction of bigscreen-player (the device argument).
+TV application layer modifiers. Handles lower level interaction with specific devices. The TAL device object needs to be dynamically injected into `bigscreen-player` upon construction of bigscreen-player (the device argument), if using the TAL playback strategy.
 
 ```
-var bigscreenPlayer = BigscreenPlayer()
+// Before bigscreenPlayer.init, playback strategy must be configured to use TAL 
+// i.e. window.bigscreenPlayer.playbackStrategy = 'talstrategy';
+
+var bigscreenPlayer = BigscreenPlayer();
 bigscreenPlayer.init(playbackElement, corePlaybackData, windowType, enableSubtitles, liveSupport, device);
 ```
 
