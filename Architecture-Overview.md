@@ -7,7 +7,7 @@ Further setup code and specific examples can be found in the repo itself. A good
 ## Overview
 The following diagram provides a visual overview into the different components that make up `bigscreen-player`.
 
-<img src="https://github.com/bbc/bigscreen-player/blob/bsp_add_docs/docs/arch/overarch.svg">
+<img src="https://github.com/bbc/bigscreen-player/blob/master/docs/arch/overarch.svg">
 
 
 ## Dependencies
