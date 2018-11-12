@@ -13,8 +13,18 @@ The following diagram provides a visual overview into the different components t
 ## Dependencies
 As it stands, the player relies on two dependencies:
 
-- [Dash.js](https://github.com/bbc/dash.js) : Our custom fork of the reference implementation of the ***dynamic adaptive streaming over http*** protocol. Used for MSE (Media Source Extension) capable devices. This is required in specifically by `bigscreen-player`.
-- [TAL Playback Modifiers](http://bbc.github.io/tal/overview/device-configuration.html) : TV application layer modifiers. Handles lower level interaction with specific devices. TAL is dynamically injected into `bigscreen-player`.
+#### [Dash.js](https://github.com/bbc/dash.js)
+Our custom fork of the reference implementation of the ***dynamic adaptive streaming over http*** protocol. Used for MSE (Media Source Extension) capable devices. This is required in specifically by `bigscreen-player`, when the mse-strategy is used.
+
+#### [TAL Playback Modifiers](http://bbc.github.io/tal/overview/device-configuration.html)
+TV application layer modifiers. Handles lower level interaction with specific devices. The TAL device object needs to be dynamically injected into `bigscreen-player` upon construction of bigscreen-player (the device argument).
+
+```
+var bigscreenPlayer = BigscreenPlayer()
+bigscreenPlayer.init(playbackElement, corePlaybackData, windowType, enableSubtitles, liveSupport, device);
+```
+
+For further documentation on the device object setup, please refer to the [TAL device documentation](https://bbc.github.io/tal/jsdoc/antie.devices.BrowserDevice.html).
 
 ## Player Component
 This stage provides a wrapper for the interaction with all of the individual strategies and is what `bigscreen-player` uses to interact with the video element, at its core.
