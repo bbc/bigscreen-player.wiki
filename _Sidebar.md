@@ -7,4 +7,6 @@
     * [Architecture Overview](https://github.com/bbc/bigscreen-player/wiki/Architecture-Overview)
     * [Playback Strategies](https://github.com/bbc/bigscreen-player/wiki/Playback-Strategy)
     * [Mocking Playback](https://github.com/bbc/bigscreen-player/wiki/Mocking-Bigscreen-Player)
-    
+* Testing 
+   * [Areas Impacted for Bigscreen Player Changes](https://github.com/bbc/bigscreen-player/wiki/Areas-Impacted)
+ 
