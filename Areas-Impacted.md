@@ -1,5 +1,6 @@
 This page lists the areas that are to be considered for testing bigscreen player changes on TAP and CATAL 
 # On Demand 
+Different Video Streaming types should be considered - MP4 , HLS , DASH 
 * Subtitles
 * CDN Failover
 * Autoplay
@@ -12,6 +13,7 @@ This page lists the areas that are to be considered for testing bigscreen player
 * ABR
 
 # Live Playback 
+Different Video Streaming types should be considered - HLS , DASH 
 Different types of live playback capability should be considered - **Playable , Restartable , Seekable**
 
 ### Sliding Windows - Video Simulcast , Audio Simulcast , Audio Webcast
