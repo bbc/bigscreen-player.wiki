@@ -13,4 +13,4 @@ To contribute to the development process, the following links may help in unders
 
 # Testing 
 Following should give an idea about how the test approach should be drafted when testing changes to bigscreen player made by  **Playback Core team , Inner source , Open Source**
-* [Areas Impacted for Bigscreen Player Changes](https://github.com/bbc/bigscreen-player/wiki/Manual-Testing)
+* [Areas Impacted for Bigscreen Player Changes](https://github.com/bbc/bigscreen-player/wiki/Areas-Impacted)
