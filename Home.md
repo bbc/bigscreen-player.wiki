@@ -10,3 +10,7 @@ To contribute to the development process, the following links may help in unders
 * [Architecture Overview](https://github.com/bbc/bigscreen-player/wiki/Architecture-Overview)
 * [Playback Strategies](https://github.com/bbc/bigscreen-player/wiki/Playback-Strategy)
 * [Mocking](https://github.com/bbc/bigscreen-player/wiki/Mocking-Bigscreen-Player)
+
+# Testing 
+Following should give an idea about how the test approach should be drafted when testing changes to bigscreen player made by  **Playback Core team , Inner source , Open Source**
+* [Areas Impacted for Bigscreen Player Changes](https://github.com/bbc/bigscreen-player/wiki/Manual-Testing)
