@@ -1,4 +1,4 @@
-This page lists the areas that are to be considered for testing bigscreen player changes 
+This page lists the areas that are to be considered for testing bigscreen player changes on TAP and CATAL 
 # On Demand 
 * Subtitles
 * CDN Failover
