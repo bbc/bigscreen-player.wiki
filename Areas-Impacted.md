@@ -31,7 +31,7 @@ Different types of live playback capability should be considered - **Playable , 
 * Watch form Live
 * Live restart
 * Seeking 
-3. End of playback
+3. End of stream (Ended Event)
 
 ## Stats
 1. Playback quality stats 
