@@ -38,6 +38,3 @@ Different types of live playback capability should be considered - **Playable , 
 ## Stats
 1. Playback quality stats 
 2. AV Stats
-3. Rdot Stats
-4. Youview Stats
-5. BARB Stats
