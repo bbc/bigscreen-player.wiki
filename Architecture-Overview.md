@@ -33,14 +33,15 @@ For further documentation on the device object setup, please refer to the [TAL d
 This stage provides a wrapper for the interaction with all of the individual strategies and is what `bigscreen-player` uses to interact with the video element, at its core.
 
 ### Strategies
-A concept specific to `bigscreen-player` are the different types of strategies. As can be seen in the architecture diagram, there are three strategies:
+A concept specific to `bigscreen-player` are the different types of strategies. As can be seen in the architecture diagram, there are four strategies:
 
 - **TAL (TV Application Layer)**: Handles all of the interaction with the TAL Playback Modifiers. Generally used for older devices that aren't capable of MSE.
-- **Hybrid** : Available to devices that support both types of playback (TAL & MSE). Can be configured to optimise playback to use the best strategy for individual types of playback.
+- **Native**: A strategy that refactors some of the TAL media playback modifiers, now referred to as *native-modifiers*. This is in migration and is intended to support more of the TAL playback modifiers, in the future.
+- **Hybrid**: Available to devices that support both types of playback (Native & MSE). Can be configured to optimise playback to use the best strategy for individual types of playback.
 - **MSE (Media Source Extensions)**: Handles all of the interaction with the Dash.js dependency. Used for fully certified MSE devices.
 
 ## Plugin Interface
-This interface is designed to be used for updating statistics on certain events that are surfaced by the `Bigscreen-player`. Any custom type of plugin can be registered that conforms to the plugin format. 
+This interface is designed to be used for updating statistics on certain events that are surfaced by the `bigscreen-player`. Any custom type of plugin can be registered that conforms to the plugin format. 
 
 Please refer to the player [README](https://github.com/bbc/bigscreen-player/blob/master/README.md) for instructions and examples on creating, and registering a plugin.
 
@@ -48,7 +49,7 @@ Please refer to the player [README](https://github.com/bbc/bigscreen-player/blob
 During development, `bigscreen-player` offers a form of debugging with an on-screen debugger. Using this tool, specific events can be monitored to check successful execution of the program logic. This is particularly useful where no native JS consoles are accessible on certain devices.
 
 ### The Chronicle
-The debug-tool latches ontop of the `chronicle` which acts simarly to the plugin interface. It has a reference to all of the callbacks that need to be updated upon a debug event occuring. 
+The debug-tool latches on top of the `chronicle` which acts similarly to the plugin interface. It has a reference to all of the callbacks that need to be updated upon a debug event occurring. 
 
 This could allow for a possible extension of the debugging interface *if* needed.
 
