@@ -1,5 +1,3 @@
-# Architecture Decision Record 001: Native Strategy
-
 # Context
 
 * As it stands, `bigscreen-player` requires using the `tal` device object - when in `talstrategy` - to obtain a media player for playback
