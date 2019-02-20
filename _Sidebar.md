@@ -7,6 +7,10 @@
     * [Architecture Overview](https://github.com/bbc/bigscreen-player/wiki/Architecture-Overview)
     * [Playback Strategies](https://github.com/bbc/bigscreen-player/wiki/Playback-Strategy)
     * [Mocking Playback](https://github.com/bbc/bigscreen-player/wiki/Mocking-Bigscreen-Player)
+
+* Architecture Decision Records
+    * [ADR 001: Native Strategy](https://github.com/bbc/bigscreen-player/wiki/Architecture-Decision-Record-001:-Native-Strategy)
+
 * Testing 
    * [Areas Impacted](https://github.com/bbc/bigscreen-player/wiki/Areas-Impacted)
  
