@@ -1,4 +1,4 @@
-### init(playbackElement, bigscreenPlayerData, newWindowType, enableSubtitles, newLiveSupport)
+### init(playbackElement, bigscreenPlayerData, newWindowType, enableSubtitles, device, callbacks)
 
 Initialises Bigscreen Player - required to be called at the start of every playback session. 
 
@@ -42,7 +42,17 @@ Initialises Bigscreen Player - required to be called at the start of every playb
 
 `enableSubtiles: Boolean`
 
-`newLiveSupport: String ('seekable' || 'restartable' || 'playable')`
+`device: TAL Device`
+
+`callbacks: Object` (optional)
+
+```javascript
+{
+  onSuccess: Function, // called when bigscreen-player is initialised and playback begun.
+  onError: Function    // called only if the manifest loading/parsing has been attempted by bigscreen-player and fails.
+}
+```
+
 
 ___
 
