@@ -12,6 +12,7 @@
 
 * Architecture Decision Records
     * [ADR 001: Native Strategy](https://github.com/bbc/bigscreen-player/wiki/Architecture-Decision-Record-001:-Native-Strategy)
+    * [ADR 002: Use of Sinon for unit testing](https://github.com/bbc/bigscreen-player/wiki/Architecture-Decision-Record-002:-Use-of-Sinon-for-unit-testing)
 
 * Testing 
    * [Areas Impacted](https://github.com/bbc/bigscreen-player/wiki/Areas-Impacted)
