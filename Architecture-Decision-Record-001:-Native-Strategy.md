@@ -1,3 +1,5 @@
+Originally Added: February 20th, 2019
+
 # Context
 
 * As it stands, `bigscreen-player` requires using the `tal` device object - when in `talstrategy` - to obtain a media player for playback
