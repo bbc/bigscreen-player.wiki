@@ -126,6 +126,13 @@ Returns an object including the current start and end times.
 
 ___
 
+### getPlayingAtLiveEdge) : Bool
+
+Returns true if media is initialised and playing a live stream within a tolerance of the end of the seekable range (10 seconds).
+
+___
+
+
 ### getDuration() : Number
 
 Returns the duration (in seconds) of the curernt media asset.
