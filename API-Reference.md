@@ -14,7 +14,8 @@ Initialises Bigscreen Player - required to be called at the start of every playb
     mimeType: 'video/mp4',
     urls: [
       {
-        url: 'https://www.cdn1url.com/reallygoodvideo'
+        url: 'https://www.cdn1url.com/reallygoodvideo',
+        cdn: 'cdn1'
       }
     ]
   }
