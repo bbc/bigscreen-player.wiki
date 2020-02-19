@@ -9,7 +9,7 @@ There are four options for this strategy:
 Your app should write this globally to the window before initialising Bigscreen Player. This enables only the required media player code to be loaded. For example, if MSE playback is not needed, the *dashjs* library does not have to be loaded.
 
 ```javascript
-window.bigscreenPayer.playbackStrategy = 'msestrategy' // OR 'talstrategy' OR 'hybridstrategy' OR 'nativestrategy')
+window.bigscreenPayer.playbackStrategy = 'msestrategy' // OR 'talstrategy' OR 'nativestrategy' OR 'hybridstrategy'
 ```
 
 The player will require in the correct strategy file at runtime.
@@ -46,7 +46,7 @@ When using hybrid, the strategy is chosen at the point of playback. It defaults 
 
 The Native strategy can be reverted to on a hybrid device by adding exceptions based on the media's window type (STATIC, SLIDING, GROWING) and whether the content is UHD.
 
-The following example would use MSE playback for STATIC and GROWING window types, and TAL playback for UHD and SLIDING window content.
+The following example would use MSE playback for STATIC and GROWING window types, and Native playback for UHD and SLIDING window content.
 
 ```javascript
 window.bigscreenPlayer.playbackStrategy = 'hybridstrategy';
