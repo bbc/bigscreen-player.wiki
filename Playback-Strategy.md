@@ -30,7 +30,7 @@ We are gradually migrating the TAL media player implementations into the Native 
 Other TAL playback implementations (variants of the above and 3 different Samsung specific implementations) are not yet supported by Native Strategy, and will require TAL.
 
 This requires additional config, to select which implementation to use and indicate the device's live playback capability:
-```
+```javascript
 liveSupport: 'seekable', // OR 'none' OR 'playable' OR 'restartable'; defaults to 'playable'
 mediaPlayer: 'html5' // OR 'cehtml'; defaults to 'html5'
 ```
