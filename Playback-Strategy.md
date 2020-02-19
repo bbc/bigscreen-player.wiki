@@ -31,8 +31,8 @@ Other TAL playback implementations (variants of the above and 3 different Samsun
 
 This requires additional config, to select which implementation to use and indicate the device's live playback capability:
 ```javascript
-liveSupport: 'seekable', // OR 'none' OR 'playable' OR 'restartable'; defaults to 'playable'
-mediaPlayer: 'html5' // OR 'cehtml'; defaults to 'html5'
+window.bigscreenPlayer.liveSupport: 'seekable', // OR 'none' OR 'playable' OR 'restartable'; defaults to 'playable'
+window.bigscreenPlayer.mediaPlayer: 'html5' // OR 'cehtml'; defaults to 'html5'
 ```
 
 ## Hybrid Strategy
