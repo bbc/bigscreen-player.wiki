@@ -27,6 +27,7 @@ The TAL strategy utilises the media player from the BBC's open source TV Applica
 We are gradually migrating the TAL media player implementations into the Native Strategy, so that you can play media on devices that do not support Media Source Extensions without TAL. So far there is support for playback via:
 - HTHML5
 - CEHTML
+
 Other TAL playback implementations (variants of the above and 3 different Samsung specific implementations) are not yet supported by Native Strategy, and will require TAL.
 
 This requires additional config, to select which implementation to use and indicate the device's live playback capability:
