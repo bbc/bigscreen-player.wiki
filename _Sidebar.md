@@ -16,4 +16,7 @@
 
 * Testing 
    * [Areas Impacted](https://github.com/bbc/bigscreen-player/wiki/Areas-Impacted)
+
+* Features
+   * [CDN Failover](https://github.com/bbc/bigscreen-player/wiki/CDN-Failover)
  
