@@ -2,7 +2,7 @@
 
 Different Streaming types should be considered - MP4, HLS, DASH - Audio and Video
 * Subtitles (currently on demand only)
-* CDN Failover
+* [CDN Failover](https://github.com/bbc/bigscreen-player/wiki/CDN-Failover)
 * Tearing down playback and immediately starting something new (e.g 'autoplay' features - *BBC note: different implementations for iPlayer and Sport*)
 * Soak testing (i.e. play for a long period of time)
 * End of playback 
