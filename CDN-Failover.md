@@ -12,7 +12,10 @@ _Note: CDN Failover is not attempted if the error occurs in last 60 secs of stat
 
 ## Standard Failover - On all devices/playback strategies 
 
-### Buffering timeout Errors - Loss of Network (*BBC User Facing error codes: 02110 , 03110 , 04110*)
+### Buffering timeout Errors (*BBC User Facing error codes: 02110 , 03110 , 04110*)
+Some potential causes:
+- Loss of Network
+- Internal error not reported by device browser
 
 #### Errors at the start of the playback 
 
@@ -27,7 +30,11 @@ _Note: CDN Failover is not attempted if the error occurs in last 60 secs of stat
 
 _**This can be replicated by network throttling. We usually use very low setting of 12 kb/s to trigger buffering.**_
 
-### FATAL Errors - Loss of CDN, unavailable CDN (*BBC User Facing error codes: 02100, 03100, 04100*)
+### FATAL Errors (*BBC User Facing error codes: 02100, 03100, 04100*)
+Some potential causes:
+- Loss of CDN, unavailable CDN
+- Corrupted stream
+- Issue with the device browser
 
 1. Playback strategy reports error event
 1. Bigscreen Player is in WAITING state
