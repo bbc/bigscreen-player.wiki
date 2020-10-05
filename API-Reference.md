@@ -1,4 +1,4 @@
-### init(playbackElement, bigscreenPlayerData, newWindowType, enableSubtitles, device, callbacks)
+### init(playbackElement, bigscreenPlayerData, newWindowType, enableSubtitles, callbacks)
 
 Initialises Bigscreen Player - required to be called at the start of every playback session. 
 
@@ -42,8 +42,6 @@ Initialises Bigscreen Player - required to be called at the start of every playb
 `newWindowType: WindowType.STATIC || WindowType.GROWING || WindowType.SLIDING`
 
 `enableSubtiles: Boolean`
-
-`device: TAL Device`
 
 `callbacks: Object` (optional)
 

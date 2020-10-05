@@ -16,27 +16,13 @@ As it stands, the player relies on two dependencies:
 #### [Dash.js](https://github.com/bbc/dash.js)
 Our custom fork of the reference implementation of the ***dynamic adaptive streaming over http*** protocol. Used for MSE (Media Source Extension) capable devices. This is required in specifically by `bigscreen-player`, when the mse-strategy is used.
 
-#### [TAL Playback Modifiers](http://bbc.github.io/tal/overview/device-configuration.html)
-TV application layer modifiers. Handles lower level interaction with specific devices. The TAL device object needs to be dynamically injected into `bigscreen-player` upon construction of bigscreen-player (the device argument), if using the TAL playback strategy.
-
-```
-// Before bigscreenPlayer.init, playback strategy must be configured to use TAL 
-// i.e. window.bigscreenPlayer.playbackStrategy = 'talstrategy';
-
-var bigscreenPlayer = BigscreenPlayer();
-bigscreenPlayer.init(playbackElement, corePlaybackData, windowType, enableSubtitles, liveSupport, device);
-```
-
-For further documentation on the device object setup, please refer to the [TAL device documentation](https://bbc.github.io/tal/jsdoc/antie.devices.BrowserDevice.html).
-
 ## Player Component
 This stage provides a wrapper for the interaction with all of the individual strategies and is what `bigscreen-player` uses to interact with the video element, at its core.
 
 ### Strategies
 A concept specific to `bigscreen-player` are the different types of strategies. As can be seen in the architecture diagram, there are four strategies:
 
-- **TAL (TV Application Layer)**: Handles all of the interaction with the TAL Playback Modifiers. Generally used for older devices that aren't capable of MSE.
-- **Native**: A strategy that refactors some of the TAL media playback modifiers, now referred to as *native-modifiers*. This is in migration and is intended to support more of the TAL playback modifiers, in the future.
+- **Native**: A strategy that refactors some of the TAL media playback modifiers, now referred to as *native-modifiers*.
 - **Hybrid**: Available to devices that support both types of playback (Native & MSE). Can be configured to optimise playback to use the best strategy for individual types of playback.
 - **MSE (Media Source Extensions)**: Handles all of the interaction with the Dash.js dependency. Used for fully certified MSE devices.
 
