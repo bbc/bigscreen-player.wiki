@@ -4,6 +4,7 @@ There are three options for this strategy:
 * msestrategy
 * nativestrategy
 * hybridstrategy
+* basicstrategy
 
 Your app should write this globally to the window before initialising Bigscreen Player. This enables only the required media player code to be loaded. For example, if MSE playback is not needed, the *dashjs* library does not have to be loaded.
 
@@ -48,3 +49,7 @@ The following example would use MSE playback for STATIC and GROWING window types
 window.bigscreenPlayer.playbackStrategy = 'hybridstrategy';
 window.bigscreenPlayer.mseExceptions = ['uhd', 'slidingWindow'];
 ```
+
+## Basic Strategy
+
+This strategy is similar to native, in that it relies on the browser's media element to handle play back of the source provided. It is intended to be a lightweight wrapper around standard HTML5 media playback. It is media element event driven, and contains none of the workarounds (such as overrides and sentinels) that the native strategy does.
