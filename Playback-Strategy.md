@@ -9,7 +9,7 @@ There are three options for this strategy:
 Your app should write this globally to the window before initialising Bigscreen Player. This enables only the required media player code to be loaded. For example, if MSE playback is not needed, the *dashjs* library does not have to be loaded.
 
 ```javascript
-window.bigscreenPayer.playbackStrategy = 'msestrategy' // OR 'nativestrategy' OR 'hybridstrategy'
+window.bigscreenPayer.playbackStrategy = 'msestrategy' // OR 'nativestrategy' OR 'hybridstrategy' OR 'basicstategy'
 ```
 
 The player will require in the correct strategy file at runtime.
