@@ -16,6 +16,9 @@ As it stands, the player relies on two dependencies:
 #### [Dash.js](https://github.com/bbc/dash.js)
 Our custom fork of the reference implementation of the ***dynamic adaptive streaming over http*** protocol. Used for MSE (Media Source Extension) capable devices. This is required in specifically by `bigscreen-player`, when the mse-strategy is used.
 
+#### [imscJS](https://github.com/bbc/imscJS)
+Our custom fork for rendering subtitles.
+
 ## Player Component
 This stage provides a wrapper for the interaction with all of the individual strategies and is what `bigscreen-player` uses to interact with the video element, at its core.
 
@@ -25,6 +28,7 @@ A concept specific to `bigscreen-player` are the different types of strategies. 
 - **Native**: A strategy that refactors some of the TAL media playback modifiers, now referred to as *native-modifiers*.
 - **Hybrid**: Available to devices that support both types of playback (Native & MSE). Can be configured to optimise playback to use the best strategy for individual types of playback.
 - **MSE (Media Source Extensions)**: Handles all of the interaction with the Dash.js dependency. Used for fully certified MSE devices.
+- **Basic**: Traditional HTML5 media playback.
 
 ## Plugin Interface
 This interface is designed to be used for updating statistics on certain events that are surfaced by the `bigscreen-player`. Any custom type of plugin can be registered that conforms to the plugin format. 

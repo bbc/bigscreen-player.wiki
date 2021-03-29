@@ -1,6 +1,6 @@
 As part of the configuration of Bigscreen Player, a 'playback strategy' should be provided.
 
-There are three options for this strategy:
+There are four options available:
 * msestrategy
 * nativestrategy
 * hybridstrategy

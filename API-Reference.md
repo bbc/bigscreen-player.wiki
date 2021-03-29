@@ -34,7 +34,18 @@ Initialises Bigscreen Player - required to be called at the start of every playb
         url: String, // URL to the media file itself
         cdn: String // Displayed by Debug Tool
       }
-    ]
+    ],
+    captions: {
+      captionsUrl: String, // New API for subtitles (VOD & Live URL)
+      // Live Urls need to contain $segment$ so they can be fetched similar to segmented media.
+      segmentLength: Number // Required to calculate live subtitle segment to fetch & live subtitle URL.
+    },
+    subtitleCustomisation: {
+      size: Number,
+      lineHeight: Number,
+      fontFamily: String,
+      backgroundColour: String // (css colour, hex)
+    }
   }
 }
 ```
@@ -190,6 +201,61 @@ ___
 ### isSubtitlesAvailable() : Boolean
 
 Returns whether subtitles are available for this media asset.
+
+___
+
+### areSubtitlesCustomisable()
+
+Returns !window.bigscreenPlayer.overrides.legacySubtitles. Customisation is only available for IMSC which is the default.
+
+___
+
+### customiseSubtitles(styleOpts)
+
+Change subtitles styling. styleOpts
+
+- size: Scale the current font size. 1 is the current size
+- lineHeight: Scale the current line height. 1 is the current lineHeight
+- fontFamily: font override. Multiple can be provided in the same string using commas to seperate.
+- backgroundColour: (css color or hex)
+
+`styleOpts : Object`
+
+```javascript
+{
+  size: Number,
+  lineHeight: Number,
+  fontFamily: String,
+  backgroundColour: String
+}
+```
+___
+
+### renderSubtitleExample(xmlString, styleOpts, safePosition)
+
+Render an example of subtitle styling.
+
+`xmlString : String`
+
+`styleOpts : Object`
+
+See customiseSubtitles function for options.
+
+`safePosition : Object`
+
+- left: How far from the left in %.
+
+```javascript
+{
+  left: Number
+}
+```
+
+___
+
+### clearSubtitleExample()
+
+Removes subtitle example
 
 ___
 
