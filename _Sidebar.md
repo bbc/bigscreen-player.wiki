@@ -13,8 +13,6 @@
     * [ADR 002: Use of Sinon for unit testing](https://github.com/bbc/bigscreen-player/wiki/Architecture-Decision-Record-002:-Use-of-Sinon-for-unit-testing)
     * [ADR 003: Subtitles Polling Frequency](https://github.com/bbc/bigscreen-player/wiki/Architecture-Decision-Record-003:-Subtitles-Polling-Frequency)
 
-Architecture Decision Record 003: Subtitles Polling Frequency
-
 * Testing 
    * [Areas Impacted](https://github.com/bbc/bigscreen-player/wiki/Areas-Impacted)
 
