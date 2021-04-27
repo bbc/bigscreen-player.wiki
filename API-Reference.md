@@ -243,10 +243,16 @@ See customiseSubtitles function for options.
 
 `safePosition : Object`
 
-- left: How far from the left in %.
+- top: How far from the top in %
+- right: How far from the right in %
+- bottom: How far from the bottom in %
+- left: How far from the left in %
 
 ```javascript
 {
+  top: Number
+  right: Number
+  bottom: Number
   left: Number
 }
 ```
