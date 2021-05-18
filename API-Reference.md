@@ -118,6 +118,20 @@ Returns the media asset's current time (in seconds).
 
 ___
 
+### setPlaybackRate(rate)
+
+Sets the playback rate of the media asset (multiplier).
+
+`time: Number`
+
+___
+
+### getCurrentTime() : Number
+
+Returns the media asset's playback rate.
+
+___
+
 ### getMediaKind() : MediaKinds (VIDEO || AUDIO)
 
 Returns the current media kind.
