@@ -47,7 +47,7 @@ Initialises Bigscreen Player - required to be called at the start of every playb
       backgroundColour: String // (css colour, hex)
     },
     playerSettings: { // Pass through for dash.js player settings for our MSE strategy.
-      debug: {...}
+      debug: {...},
       streaming: {...}
     }
   }
