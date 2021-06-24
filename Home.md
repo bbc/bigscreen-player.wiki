@@ -11,5 +11,5 @@ To contribute to the development process, the following links may help in unders
 * [Mocking](https://github.com/bbc/bigscreen-player/wiki/Mocking-Bigscreen-Player)
 
 # Testing 
-The following should give an idea about how the test approach should be drafted when testing changes to bigscreen player made by  **Playback Core team , Inner source , Open Source**
+The following should give an idea about how the test approach should be drafted when testing changes to bigscreen player made by  **Playback Core team, Inner source, Open Source**
 * [Areas Impacted for Bigscreen Player Changes](https://github.com/bbc/bigscreen-player/wiki/Areas-Impacted)
