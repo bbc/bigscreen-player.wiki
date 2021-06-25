@@ -4,12 +4,6 @@ This document covers the basics of the `bigscreen-player` high level architectur
 
 Further setup code and specific examples can be found in the repo itself. A good place to start is the [README](https://github.com/bbc/bigscreen-player/blob/master/README.md).
 
-## Overview
-The following diagram provides a visual overview into the different components that make up `bigscreen-player`.
-
-<img src="https://github.com/bbc/bigscreen-player/blob/master/docs/arch/overarch.svg">
-
-
 ## Dependencies
 As it stands, the player relies on two dependencies:
 
@@ -23,7 +17,7 @@ Our custom fork for rendering subtitles.
 This stage provides a wrapper for the interaction with all of the individual strategies and is what `bigscreen-player` uses to interact with the video element, at its core.
 
 ### Strategies
-A concept specific to `bigscreen-player` are the different types of strategies. As can be seen in the architecture diagram, there are four strategies:
+A concept specific to `bigscreen-player` are the different types of strategies. There are four strategies:
 
 - **Native**: A strategy that refactors some of the TAL media playback modifiers, now referred to as *native-modifiers*.
 - **Hybrid**: Available to devices that support both types of playback (Native & MSE). Can be configured to optimise playback to use the best strategy for individual types of playback.
