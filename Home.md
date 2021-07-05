@@ -1,4 +1,4 @@
-Welcome to the bigscreen-player wiki!
+<img src="https://user-images.githubusercontent.com/6772464/124475752-fbd97780-dd99-11eb-9a0c-48482bd66f8b.png" width="200" alt="Bigscreen Player logo"/>
 
 # Getting Started
 Some quick links that will help you get up and running:
